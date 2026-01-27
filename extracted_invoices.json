@@ -1,0 +1,170 @@
+{
+  "Invoice_3.pdf": {
+    "invoice_number": "W 7346",
+    "account_number": null,
+    "customer_name": "Customer_217",
+    "invoice_date": "10/10/2024",
+    "due_date": null,
+    "total_amount": "4614.06",
+    "currency": null,
+    "vendor_name": null,
+    "vendor_address": null,
+    "customer_address": null,
+    "line_items": [
+      {
+        "description": "product_59",
+        "quantity": null,
+        "unit_price": null,
+        "total_price": null
+      }
+    ],
+    "tax_amount": null,
+    "subtotal": null,
+    "payment_terms": null,
+    "purchase_order": null
+  },
+  "Invoice_2.pdf": {
+    "invoice_number": "G6101",
+    "account_number": null,
+    "customer_name": "Customer 115",
+    "invoice_date": "12/20/2024",
+    "due_date": null,
+    "total_amount": "674.96",
+    "currency": null,
+    "vendor_name": null,
+    "vendor_address": null,
+    "customer_address": null,
+    "line_items": [
+      {
+        "description": "product_67",
+        "quantity": null,
+        "unit_price": null,
+        "total_price": null
+      }
+    ],
+    "tax_amount": null,
+    "subtotal": null,
+    "payment_terms": null,
+    "purchase_order": null
+  },
+  "Invoice_6.pdf": {
+    "invoice_number": "J 6438",
+    "account_number": null,
+    "customer_name": "Customer_341",
+    "invoice_date": "6/4/2024",
+    "due_date": null,
+    "total_amount": "1841.59",
+    "currency": null,
+    "vendor_name": null,
+    "vendor_address": null,
+    "customer_address": null,
+    "line_items": [
+      {
+        "description": "product_96",
+        "quantity": null,
+        "unit_price": null,
+        "total_price": null
+      }
+    ],
+    "tax_amount": null,
+    "subtotal": null,
+    "payment_terms": null,
+    "purchase_order": null
+  },
+  "Invoice_4.pdf": {
+    "invoice_number": "L5039",
+    "account_number": null,
+    "customer_name": "Customer_210",
+    "invoice_date": "5/20/2024",
+    "due_date": null,
+    "total_amount": "3587.83",
+    "currency": null,
+    "vendor_name": null,
+    "vendor_address": null,
+    "customer_address": null,
+    "line_items": [
+      {
+        "description": "product_33",
+        "quantity": null,
+        "unit_price": null,
+        "total_price": null
+      }
+    ],
+    "tax_amount": null,
+    "subtotal": null,
+    "payment_terms": null,
+    "purchase_order": null
+  },
+  "Invoice_7.pdf": {
+    "invoice_number": "Y2188",
+    "account_number": null,
+    "customer_name": "Customer 57",
+    "invoice_date": "4/11/2024",
+    "due_date": null,
+    "total_amount": "2322.65",
+    "currency": null,
+    "vendor_name": null,
+    "vendor_address": null,
+    "customer_address": null,
+    "line_items": [
+      {
+        "description": "product_6",
+        "quantity": null,
+        "unit_price": null,
+        "total_price": null
+      }
+    ],
+    "tax_amount": null,
+    "subtotal": null,
+    "payment_terms": null,
+    "purchase_order": null
+  },
+  "Invoice_1.pdf": {
+    "invoice_number": "B7820",
+    "account_number": null,
+    "customer_name": "Customer_108",
+    "invoice_date": "2024-10-03",
+    "due_date": null,
+    "total_amount": "682.17",
+    "currency": null,
+    "vendor_name": null,
+    "vendor_address": null,
+    "customer_address": null,
+    "line_items": [
+      {
+        "description": "product_37",
+        "quantity": null,
+        "unit_price": null,
+        "total_price": null
+      }
+    ],
+    "tax_amount": null,
+    "subtotal": null,
+    "payment_terms": null,
+    "purchase_order": null
+  },
+  "Invoice_5.pdf": {
+    "invoice_number": "H3611",
+    "account_number": null,
+    "customer_name": "Customer 110",
+    "invoice_date": "8/3/2024",
+    "due_date": null,
+    "total_amount": "455.57",
+    "currency": null,
+    "vendor_name": null,
+    "vendor_address": null,
+    "customer_address": null,
+    "line_items": [
+      {
+        "description": "product_89",
+        "quantity": null,
+        "unit_price": null,
+        "total_price": null
+      }
+    ],
+    "tax_amount": null,
+    "subtotal": null,
+    "payment_terms": null,
+    "purchase_order": null
+  }
+}
